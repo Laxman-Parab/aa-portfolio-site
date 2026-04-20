@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apurva Artworks | Custom Art with Soul</title>
+  <meta
+    name="description"
+    content="Premium custom art website for Apurva Artworks featuring portraits, beach art, textured canvas work, mini canvas pieces, and emotional handmade commissions."
+  />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <img src="images/logo.png" alt="Apurva Artworks" style="height: 40px; width: auto;" />
+        <span>Apurva Artworks</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#process">How It Works</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-pill">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Custom art • beach-inspired moods • portraits • gifting</p>
+          <h1>Art that feels like a memory, not just a product.</h1>
+          <p class="hero-text">
+            Handmade custom artwork for people who want something emotional,
+            aesthetic, and deeply personal — from textured canvas pieces to soulful
+            portraits, mini canvas gifts, and beach-inspired creations.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#gallery" class="btn btn-primary">View Gallery</a>
+            <a href="#contact" class="btn btn-secondary">Start Your Order</a>
+          </div>
+
+          <!-- <div class="hero-tags">
+            <span>Canvas Art</span>
+            <span>Mini Portraits</span>
+            <span>Beach Vibes</span>
+            <span>Gift Commissions</span>
+          </div> -->
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrap glass-card">
+            <img src="images/hero-art.png" alt="Featured artwork from Apurva Artworks" />
+            <div class="hero-float-card">
+              <small>Signature mood</small>
+              <h3>Soft, emotional, custom-made artwork</h3>
+              <p>Designed for gifting, memories, and soulful spaces.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#gallery" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="featured-strip">
+      <div class="container featured-grid">
+        <div class="featured-card glass-card reveal">
+          <strong>Made for memories</strong>
+          <span>Art that preserves moments beautifully</span>
+        </div>
+        <div class="featured-card glass-card reveal">
+          <strong>Emotion-led design</strong>
+          <span>Each piece is created around your story</span>
+        </div>
+        <div class="featured-card glass-card reveal">
+          <strong>Premium handmade feel</strong>
+          <span>Soft tones, texture, depth, and elegant detail</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Curated work</p>
+          <h2>Gallery of soulful commissions and artistic moments</h2>
+          <p>
+            A premium visual showcase inspired by custom paintings, beach-art mood,
+            portraits, textured pieces, gifting-friendly work, and decorative art.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="gift">Gifting</button>
+          <button class="filter-btn" data-filter="portrait">Portrait</button>
+          <button class="filter-btn" data-filter="beach">Beach Art</button>
+          <button class="filter-btn" data-filter="texture">Canvas</button>
+          <button class="filter-btn" data-filter="mandala">Decor</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="gallery-item reveal" data-category="portrait">
+            <button
+              class="gallery-card lightbox-trigger"
+              data-image="images/gallery-6.png"
+              data-title="Mini Canvas Portrait"
+              data-description="Small emotional portrait artwork perfect for gifting."
+            >
+              <img src="images/gallery-6.png" alt="Mini canvas portrait artwork" />
+              <span class="gallery-overlay">
+                <strong>Mini Canvas Portrait</strong>
+                <small>Portrait</small>
+              </span>
+            </button>
+          </article>
+
+
+
+          <article class="gallery-item reveal" data-category="gift">
+            <button
+              class="gallery-card lightbox-trigger"
+              data-image="images/gallery-3.png"
+              data-title="Anime Phone Case Art"
+              data-description="Detailed custom artwork on everyday objects."
+            >
+              <img src="images/gallery-3.png" alt="Anime phone case artwork" />
+              <span class="gallery-overlay">
+                <strong>Custom Object Art</strong>
+                <small>Mobile Cover Art</small>
+              </span>
+            </button>
+          </article>
+
+
+
+          <article class="gallery-item reveal" data-category="mandala">
+            <button
+              class="gallery-card lightbox-trigger tall"
+              data-image="images/gallery-5.png"
+              data-title="Mandala Art"
+              data-description="Decorative mandala artwork with vibrant detailing."
+            >
+              <img src="images/gallery-5.png" alt="Mandala decorative art" />
+              <span class="gallery-overlay">
+                <strong>Mandala Art</strong>
+                <small>Decorative</small>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item reveal" data-category="beach">
+            <button
+              class="gallery-card lightbox-trigger"
+              data-image="images/gallery-1.png"
+              data-title="Goa Vibes Canvas"
+              data-description="Travel-inspired art with warm and cultural tones."
+            >
+              <img src="images/gallery-1.png" alt="Goa vibes canvas artwork" />
+              <span class="gallery-overlay">
+                <strong>Goa Vibes on Canvas</strong>
+                <small>Beach Art</small>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item reveal" data-category="texture">
+            <button
+              class="gallery-card lightbox-trigger"
+              data-image="images/gallery-7.png"
+              data-title="Wall Art Portrait"
+              data-description="Elegant wall-ready portrait artwork."
+            >
+              <img src="images/gallery-7.png" alt="Wall art portrait" />
+              <span class="gallery-overlay">
+                <strong>Wall Art Transformation</strong>
+                <small>Texture / Canvas</small>
+              </span>
+            </button>
+          </article>
+
+          <article class="gallery-item reveal" data-category="gift">
+            <button
+              class="gallery-card lightbox-trigger tall"
+              data-image="images/gallery-4.png"
+              data-title="Mother & Child Portrait"
+              data-description="Emotional portrait capturing a timeless bond."
+            >
+              <img src="images/gallery-4.png" alt="Mother and child portrait keepsake" />
+              <span class="gallery-overlay">
+                <strong>Anniversary Keepsake</strong>
+                <small>Gifting</small>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div class="content-card reveal">
+          <p class="eyebrow">About the brand</p>
+          <h2>Created for people who want art with emotion, softness, and meaning.</h2>
+          <p>
+            Apurva Artworks is built around the idea that art should feel personal.
+            It should remind you of a place, a person, a season, or a feeling you
+            never want to lose.
+          </p>
+          <p>
+            That is why every custom order is approached like a story — with mood,
+            intention, texture, and visual sensitivity. The result is not just a
+            painting. It becomes a memory you can keep, gift, or live with every day.
+          </p>
+
+          <div class="mini-stats">
+            <div class="mini-stat glass-card">
+              <strong>Custom-made</strong>
+              <span>Based on your idea and emotional tone</span>
+            </div>
+            <div class="mini-stat glass-card">
+              <strong>Instagram-born</strong>
+              <span>Built through organic visual storytelling</span>
+            </div>
+            <div class="mini-stat glass-card">
+              <strong>Gift-worthy</strong>
+              <span>Perfect for personal and thoughtful occasions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-side reveal">
+          <div class="quote-card glass-card">
+            <p>
+              “Not every memory should stay in a phone gallery. Some deserve to become art.”
+            </p>
+          </div>
+          <div class="about-image-card glass-card">
+            <img src="images/gallery-9.png" alt="Artwork process and creative mood" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>A premium order journey from idea to final artwork</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card glass-card reveal">
+            <span class="step">01</span>
+            <h3>Share your idea</h3>
+            <p>Tell the story, mood, occasion, size, and type of art you want.</p>
+          </article>
+
+          <article class="process-card glass-card reveal">
+            <span class="step">02</span>
+            <h3>Discuss the style</h3>
+            <p>Finalize references, color direction, format, and timeline.</p>
+          </article>
+
+          <article class="process-card glass-card reveal">
+            <span class="step">03</span>
+            <h3>Creation begins</h3>
+            <p>The piece is crafted with detail, texture, emotion, and care.</p>
+          </article>
+
+          <article class="process-card glass-card reveal">
+            <span class="step">04</span>
+            <h3>Receive your art</h3>
+            <p>Get the finished piece as a meaningful visual memory or gift.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Client love</p>
+          <h2>What people feel when they receive their artwork</h2>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card glass-card reveal">
+            <p>
+              “The final piece felt incredibly personal. It looked elegant and emotional at the same time.”
+            </p>
+            <strong>— Portrait Client</strong>
+          </article>
+
+          <article class="review-card glass-card reveal">
+            <p>
+              “It was for gifting, and honestly it became the most meaningful thing I have ever given.”
+            </p>
+            <strong>— Gift Order</strong>
+          </article>
+
+          <article class="review-card glass-card reveal">
+            <p>
+              “The textures, colors, and softness were beautiful. It looked premium and handmade in the best way.”
+            </p>
+            <strong>— Custom Canvas Client</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner section-small">
+      <div class="container cta-banner-inner glass-card reveal">
+        <div>
+          <p class="eyebrow">Custom commissions open</p>
+          <h2>Order your artwork early and let your memory become something beautiful.</h2>
+        </div>
+        <a href="#contact" class="btn btn-primary">Book a Custom Piece</a>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <p class="eyebrow">Contact / Order</p>
+          <h2>Let’s create something personal and unforgettable.</h2>
+          <p>
+            Fill out the form for inquiries, or jump straight to Instagram
+            to discuss your custom order.
+          </p>
+
+          <div class="contact-links">
+            <a href="https://www.instagram.com/artistic_soul28/" target="_blank" rel="noopener noreferrer" class="contact-link glass-card">
+              <strong>Instagram</strong>
+              <span>@Apurva Artworks</span>
+            </a>
+            <!-- <a href="https://wa.me/919999999999?text=Hi%20Apurva Artworks,%20I%20want%20to%20place%20a%20custom%20art%20order." target="_blank" rel="noopener noreferrer" class="contact-link glass-card">
+              <strong>WhatsApp</strong>
+              <span>Start your order conversation</span>
+            </a> -->
+          </div>
+        </div>
+        
+        <form class="contact-form glass-card reveal" action="https://formspree.io/f/meevzbbw" method="POST">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="field">
+            <label for="contactInput">Phone or Email</label>
+            <input type="text" id="contactInput" name="contactInput" placeholder="Enter your contact details" required />
+          </div>
+
+          <div class="field">
+            <label for="artType">Artwork Type</label>
+            <select id="artType" name="artType" required>
+              <option value="">Choose an option</option>
+              <option value="portrait">Portrait</option>
+              <option value="mini-canvas">Mini Canvas Portrait</option>
+              <option value="texture">Textured Canvas</option>
+              <option value="gift">Gift Artwork</option>
+              <option value="mandala">Decorative / Mandala</option>
+              <option value="other">Other Custom Request</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Your Idea</label>
+            <textarea id="message" name="message" rows="5" placeholder="Describe the idea, memory, mood, occasion, size, or reference..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+          <!-- <p class="form-note">
+            Demo form only. Later you can connect this to Formspree, Netlify Forms, or EmailJS.
+          </p> -->
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+      <a href="#home" class="brand footer-brand">
+        <img src="images/logo.png" alt="Apurva Artworks" style="height: 40px; width: auto;" />
+        <span>Apurva Artworks</span>
+      </a>
+        <p>Custom emotional art, premium gifting pieces, and soulful handmade visuals.</p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#process">How It Works</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- <a
+    href="https://wa.me/919999999999?text=Hi%20Apurva Artworks,%20I%20want%20to%20know%20more%20about%20your%20custom%20art."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <span>WhatsApp</span>
+  </a> -->
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button>
+    <div class="lightbox-content">
+      <img id="lightboxImage" src="" alt="Artwork preview" />
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
